@@ -1,0 +1,32 @@
+{
+  "users": [
+    {
+      "firstName": "M Jamee",
+      "lastName": "Raza",
+      "email": "jameeraza79@gmail.com",
+      "password": "Jameeraza",
+      "id": "CyeLEleW-L0"
+    }
+  ],
+  "skills": [
+    {
+      "id": "1",
+      "skill": "React Native",
+      "experience": "2 years",
+      "email": "test@gmail.com"
+    },
+    {
+      "skill": "Front end ",
+      "experience": "4 years ",
+      "email": "jameeraza79@gmail.com",
+      "id": "dyCwwInJfCw"
+    },
+    {
+      "skill": "Back-End",
+      "experience": "5 month ",
+      "email": "mjamijami@gmail.com",
+      "id": "Tu8iYxGxHHM"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
