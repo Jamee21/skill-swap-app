@@ -6,6 +6,69 @@
       "email": "jameeraza79@gmail.com",
       "password": "Jameeraza",
       "id": "CyeLEleW-L0"
+    },
+    {
+      "firstName": "Jami",
+      "lastName": "Raza",
+      "email": "mjamijami46@gmail.com",
+      "password": "Jamiraza",
+      "id": "g-CniiCEV1w"
+    },
+    {
+      "firstName": "Abc",
+      "lastName": "Def",
+      "email": "abcd@gmail.com",
+      "password": "123456",
+      "id": "m8xlKU4u9uU"
+    },
+    {
+      "firstName": "Ahtisham ",
+      "lastName": "Shami",
+      "email": "ahtisham.shami.7834@gmail.com",
+      "password": "Shami234",
+      "id": "8V-GM_zDnws"
+    },
+    {
+      "firstName": "Qwer Qwer 12",
+      "lastName": "Qwer",
+      "email": "qwer@gmail.com",
+      "password": "123456",
+      "id": "D4ZefASiweM"
+    },
+    {
+      "firstName": "John",
+      "lastName": "Shami",
+      "email": "shami@test.com",
+      "password": "123456",
+      "id": "KwPqQKrvZTQ"
+    },
+    {
+      "firstName": "Jamee",
+      "lastName": "Abc",
+      "email": "jami123@gmail.com",
+      "password": "123456",
+      "id": "l1NcNJAq7X4"
+    },
+    {
+      "firstName": "Abc",
+      "lastName": "Ded",
+      "email": "jami13@gmail.com",
+      "password": "1234567",
+      "id": "yGq7TwnITWM"
+    },
+    {
+      "firstName": "Ab E",
+      "lastName": "Ed",
+      "email": "abc12@gmail.com",
+      "password": "12345678",
+      "id": "wtwll9O4zTU"
+    },
+    {
+      "firstName": "A",
+      "lastName": "B",
+      "email": "ab@gmail.com",
+      "password": "123456789",
+      "id": "V_xsePHHGj0"
     }
   ],
   "skills": [
@@ -16,16 +79,230 @@
       "email": "test@gmail.com"
     },
     {
+      "name": "Raza",
       "skill": "Front end ",
-      "experience": "4 years ",
-      "email": "jameeraza79@gmail.com",
-      "id": "dyCwwInJfCw"
+      "experience": "2 years ",
+      "email": "mjamijami46@gmail.com",
+      "category": "Other",
+      "id": "rgpBfTcZfgs"
     },
     {
-      "skill": "Back-End",
-      "experience": "5 month ",
-      "email": "mjamijami@gmail.com",
-      "id": "Tu8iYxGxHHM"
+      "name": "123",
+      "skill": "Abc",
+      "experience": "2 years ",
+      "email": "abcd@gmail.com",
+      "id": "nrtDaioxK9k"
+    },
+    {
+      "name": "Ehtisham ",
+      "skill": "SQA ",
+      "experience": "1 year",
+      "email": "ahtisham.shami.7834@gmail.com",
+      "id": "BgKIWe8ZlL0"
+    },
+    {
+      "name": "Random",
+      "skill": "Random",
+      "experience": "2",
+      "email": "random@test.com",
+      "id": "-wT8R8XaCqM"
+    },
+    {
+      "name": "Jami",
+      "skill": "Front end ",
+      "experience": "2 years ",
+      "email": "jami123@gmail.com",
+      "id": "GSG1US1I4so"
+    },
+    {
+      "name": "Hshshshhd",
+      "skill": "Sbhsudijd",
+      "experience": "Hehdjjd",
+      "email": "bshshsh#hshs.com",
+      "category": "Programming",
+      "id": "HuI3mx7IdjE"
+    },
+    {
+      "name": "Ehtisham ",
+      "skill": "React",
+      "experience": "2 years",
+      "email": "ahtisham.shami.7834@gmail.com",
+      "category": "Programming",
+      "id": "mRVwGQnLP04"
+    }
+  ],
+  "messages": [
+    {
+      "senderEmail": "mjamijami46@gmail.com",
+      "receiverEmail": "abcd@gmail.com",
+      "senderName": "Jami Raza",
+      "text": "Hello",
+      "time": "6:59:14 PM",
+      "id": "qveHjzZX3dU"
+    },
+    {
+      "senderEmail": "mjamijami46@gmail.com",
+      "receiverEmail": "jameeraza79@gmail.com",
+      "senderName": "Jami Raza",
+      "text": "Hello",
+      "time": "6:59:24 PM",
+      "id": "QWKqm4kIAtw"
+    },
+    {
+      "senderEmail": "mjamijami46@gmail.com",
+      "receiverEmail": "ahtisham.shami.7834@gmail.com",
+      "senderName": "Jami Raza",
+      "text": "Hello",
+      "time": "3:25:53 PM",
+      "id": "CwHvYQVWc74"
+    },
+    {
+      "senderEmail": "ahtisham.shami.7834@gmail.com",
+      "receiverEmail": "jameeraza79@gmail.com",
+      "senderName": "Ahtisham Shami",
+      "text": "Hello",
+      "time": "3:26:51 PM",
+      "id": "ZwVVChGzx8A"
+    },
+    {
+      "senderEmail": "ahtisham.shami.7834@gmail.com",
+      "receiverEmail": "mjamijami46@gmail.com",
+      "senderName": "Ahtisham Shami",
+      "text": "Hey",
+      "time": "3:27:27 PM",
+      "id": "jYLklCyqLog"
+    },
+    {
+      "senderEmail": "mjamijami46@gmail.com",
+      "receiverEmail": "ahtisham.shami.7834@gmail.com",
+      "senderName": "Jami Raza",
+      "text": "123",
+      "time": "3:28:18 PM",
+      "id": "SYzioacTdxg"
+    },
+    {
+      "senderEmail": "ahtisham.shami.7834@gmail.com",
+      "receiverEmail": "mjamijami46@gmail.com",
+      "senderName": "Ahtisham Shami",
+      "text": "456",
+      "time": "3:28:25 PM",
+      "id": "Vc_BzLF4Cns"
+    },
+    {
+      "senderEmail": "qwer@gmail.com",
+      "receiverEmail": "jameeraza79@gmail.com",
+      "senderName": "Qwer Qwer",
+      "text": "Tyyyy",
+      "time": "3:47:38 PM",
+      "id": "5-8zRmSkRfs"
+    },
+    {
+      "senderEmail": "jami123@gmail.com",
+      "receiverEmail": "shami@test.com",
+      "senderName": "Jamee Abc",
+      "text": "Hello",
+      "time": "4:00:33 PM",
+      "id": "_o26zP0qMRU"
+    },
+    {
+      "senderEmail": "shami@test.com",
+      "receiverEmail": "jami123@gmail.com",
+      "senderName": "John Shami",
+      "text": "Jamee pharr\n",
+      "time": "4:00:39 PM",
+      "id": "NT1TGEHkJpA"
+    },
+    {
+      "senderEmail": "mjamijami46@gmail.com",
+      "receiverEmail": "ahtisham.shami.7834@gmail.com",
+      "senderName": "Jami Raza",
+      "text": "Mmm\nUieohdjdbdj",
+      "time": "4:47:01 PM",
+      "id": "aISDEEJf0-k"
+    },
+    {
+      "senderEmail": "mjamijami46@gmail.com",
+      "receiverEmail": "qwer@gmail.com",
+      "senderName": "Jami Raza",
+      "text": "Hello ",
+      "time": "4:59:51 PM",
+      "id": "eioCEqUmG7E"
+    },
+    {
+      "senderEmail": "qwer@gmail.com",
+      "receiverEmail": "mjamijami46@gmail.com",
+      "senderName": "Qwer Qwer 12 Qwer",
+      "text": "Hi",
+      "time": "5:00:05 PM",
+      "id": "IyDna5XNXTw"
+    },
+    {
+      "senderEmail": "mjamijami46@gmail.com",
+      "receiverEmail": "qwer@gmail.com",
+      "senderName": "Jami Raza",
+      "text": "Cnhg",
+      "time": "5:00:13 PM",
+      "id": "8eigcfV6qLA"
+    },
+    {
+      "senderEmail": "qwer@gmail.com",
+      "receiverEmail": "mjamijami46@gmail.com",
+      "senderName": "Qwer Qwer 12 Qwer",
+      "text": "Hfd",
+      "time": "5:00:21 PM",
+      "id": "CJ6WUPP0ddM"
+    }
+  ],
+  "swapRequests": [
+    {
+      "fromEmail": "qwer@gmail.com",
+      "fromName": "Qwer Qwer",
+      "toEmail": "test@gmail.com",
+      "toName": "test@gmail.com",
+      "offersSkill": "Python programming",
+      "wantsSkill": "React Native",
+      "status": "pending",
+      "id": "f4ed9xifRME"
+    },
+    {
+      "fromEmail": "jami123@gmail.com",
+      "fromName": "Jamee Abc",
+      "toEmail": "random@test.com",
+      "toName": "random@test.com",
+      "offersSkill": "React native",
+      "wantsSkill": "Random",
+      "status": "pending",
+      "id": "UpySjl4R1Ak"
+    },
+    {
+      "fromEmail": "shami@test.com",
+      "fromName": "John Shami",
+      "toEmail": "jami123@gmail.com",
+      "toName": "Jamee Abc",
+      "offersSkill": "Graphic",
+      "wantsSkill": "Front end ",
+      "status": "accepted",
+      "id": "aACMyNragvs"
+    },
+    {
+      "fromEmail": "qwer@gmail.com",
+      "fromName": "Qwer Qwer 12 Qwer",
+      "toEmail": "mjamijami46@gmail.com",
+      "toName": "Jami Raza",
+      "offersSkill": "Graphic",
+      "wantsSkill": "Front end ",
+      "status": "accepted",
+      "id": "av0nYCGC4_0"
+    },
+    {
+      "fromEmail": "qwer@gmail.com",
+      "fromName": "Qwer Qwer 12 Qwer",
+      "toEmail": "mjamijami46@gmail.com",
+      "toName": "Jami Raza",
+      "offersSkill": "Frot",
+      "wantsSkill": "Front end ",
+      "status": "accepted",
+      "id": "luydABEYTiw"
     }
   ],
   "$schema": "./node_modules/json-server/schema.json"
